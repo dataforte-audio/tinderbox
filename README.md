@@ -156,6 +156,15 @@ printed knob positions; the rest are house settings. Sources are in
 | 12 | Tremolo Only | '65, intensity 8, speed 6 | reverb off |
 | 13 | Trem into Hall | '63, intensity 5, speed 3 | '80s, mix 7, decay 8, tremolo first |
 | 14 | Boosted Solo | '61, intensity 4 | '70s, both boosts +1.2 dB |
+| 15 | Alejandro Gutiérrez - dark layer | '61, intensity 5.5, speed 5.5 | '60s, mix 3.5, decay 5.5, color 3.5 |
+| 16 | Estevan Gutiérrez - noon | '61, intensity 3, speed 5 | '60s, mix 4.5, decay 5, color 4.5 |
+
+Programs 15 and 16 are two artist board settings transcribed from rig-rundown
+photos. The switch types are clear; the cream knob positions are ±0.5–1.0,
+least certain on Alejandro's DECAY/MIX/COLOR (off-axis and a hard shadow in the
+frame). Both leave the documented default order (reverb → tremolo), pre-delay 0
+and no boost/cut; the hidden Effect Order cannot be read from a photo. The
+artists are credited for the settings, not for an endorsement.
 
 ## GUI
 

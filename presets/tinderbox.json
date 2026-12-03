@@ -255,6 +255,32 @@
         "trails": 1, "tap": 0
       },
       "source": "House setting: both sides at +1.2 dB to lift a solo."
+    },
+    {
+      "name": "Alejandro Gutiérrez - dark layer",
+      "values": {
+        "trem_type": 0, "rev_type": 0,
+        "intensity": 5.5, "speed": 5.5, "mix": 3.5, "color": 3.5, "decay": 5.5,
+        "predelay": 0.0, "trem_boost": 5.0, "rev_boost": 5.0,
+        "order": 0, "trem_on": 1, "rev_on": 1,
+        "tap_div": 3, "clock_sync": 0, "clock_div": 3, "tempo": 120.0,
+        "trails": 0, "tap": 0
+      },
+      "artist": "Alejandro Gutiérrez",
+      "source": "Rig-rundown board still / close-up (Flint v2 next to the GE-7); knob pointers read as clock positions, '61 harmonic + '60s spring, both sides on, pre-delay 0, no boost/cut. Switches are clear; cream knob positions are +/-0.5-1.0, least certain on DECAY/MIX/COLOR (off-axis, hard shadow). Order set to reverb > tremolo, the documented Flint default."
+    },
+    {
+      "name": "Estevan Gutiérrez - noon",
+      "values": {
+        "trem_type": 0, "rev_type": 0,
+        "intensity": 3.0, "speed": 5.0, "mix": 4.5, "color": 4.5, "decay": 5.0,
+        "predelay": 0.0, "trem_boost": 5.0, "rev_boost": 5.0,
+        "order": 0, "trem_on": 1, "rev_on": 1,
+        "tap_div": 3, "clock_sync": 0, "clock_div": 3, "tempo": 120.0,
+        "trails": 0, "tap": 0
+      },
+      "artist": "Estevan Gutiérrez",
+      "source": "Rig-rundown board close-up (the Flint with the unicorn + star stickers); knob pointers read as clock positions, '61 harmonic + '60s spring, both sides on, pre-delay 0, no boost/cut. Switches are clear; knob positions are +/-0.5. Order set to reverb > tremolo, the documented Flint default."
     }
   ]
 }

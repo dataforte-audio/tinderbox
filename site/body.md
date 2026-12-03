@@ -14,7 +14,9 @@ MIX follows the pedal's law: dry at minimum, fully wet at maximum, and 50/50
 at three o'clock. The reverbs are original Schroeder/Freeverb-style networks
 with type-specific comb lengths, damping and modulation; the tremolos are
 behavioural models of the classic circuits. Every range and estimate is listed
-in the README.
+in the README. Two artist board settings — Alejandro and Estevan Gutiérrez —
+are included as programs 15 and 16, with their source and the reading
+confidence noted in the preset table.
 
 ## Deviations
 

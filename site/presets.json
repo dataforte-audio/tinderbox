@@ -183,5 +183,27 @@
       "trails": 1
     },
     "source": "House setting: both sides at +1.2 dB to lift a solo."
+  },
+  {
+    "name": "Alejandro Gutiérrez - dark layer",
+    "values": {
+      "intensity": 5.5,
+      "speed": 5.5,
+      "mix": 3.5,
+      "color": 3.5,
+      "decay": 5.5
+    },
+    "artist": "Alejandro Gutiérrez",
+    "source": "Rig-rundown board still / close-up (Flint v2 next to the GE-7); knob pointers read as clock positions, '61 harmonic + '60s spring, both sides on, pre-delay 0, no boost/cut. Switches are clear; cream knob positions are +/-0.5-1.0, least certain on DECAY/MIX/COLOR (off-axis, hard shadow). Order set to reverb > tremolo, the documented Flint default."
+  },
+  {
+    "name": "Estevan Gutiérrez - noon",
+    "values": {
+      "intensity": 3,
+      "mix": 4.5,
+      "color": 4.5
+    },
+    "artist": "Estevan Gutiérrez",
+    "source": "Rig-rundown board close-up (the Flint with the unicorn + star stickers); knob pointers read as clock positions, '61 harmonic + '60s spring, both sides on, pre-delay 0, no boost/cut. Switches are clear; knob positions are +/-0.5. Order set to reverb > tremolo, the documented Flint default."
   }
 ]
