@@ -4,10 +4,11 @@
 
 **Tinderbox** is a tremolo and reverb pedal: three tremolo circuits and three
 reverbs, switchable independently, with the pedal's Live Edit functions
-(pre-delay, effect order, per-side boost/cut and tap division) on the face.
-It follows the documented control set and ranges of the Strymon Flint v2, but
-the circuits and reverbs are our own models — no firmware, code or preset data
-from the original is used.
+(pre-delay, effect order and per-side boost/cut) on the face and tap division
+in the host parameter list.
+It follows the documented control set and ranges of the Strymon Flint v2; the
+circuits and reverbs are our own models — no firmware, code or preset data from
+the original is used.
 
 Built with [DPF](https://github.com/DISTRHO/DPF) and Faust: one codebase
 produces LV2 (with a scalable cairo UI and a static modgui), VST3, CLAP and a
