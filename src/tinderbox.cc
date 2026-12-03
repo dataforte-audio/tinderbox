@@ -75,6 +75,8 @@ private:
 	FAUSTFLOAT fHslider2;
 	FAUSTFLOAT	*fHslider2_;
 	double fRec9[2];
+	FAUSTFLOAT fEntry4;
+	FAUSTFLOAT	*fEntry4_;
 	FAUSTFLOAT fHslider3;
 	FAUSTFLOAT	*fHslider3_;
 	double fRec10[2];
@@ -97,11 +99,11 @@ private:
 	FAUSTFLOAT fHslider5;
 	FAUSTFLOAT	*fHslider5_;
 	double fRec14[2];
-	FAUSTFLOAT fEntry4;
-	FAUSTFLOAT	*fEntry4_;
-	double fRec15[2];
 	FAUSTFLOAT fEntry5;
 	FAUSTFLOAT	*fEntry5_;
+	double fRec15[2];
+	FAUSTFLOAT fEntry6;
+	FAUSTFLOAT	*fEntry6_;
 	double fRec16[2];
 	int IOTA0;
 	double fVec3[65536];
@@ -217,8 +219,8 @@ private:
 	double fConst66;
 	double fRec3[2];
 	double fRec1[2];
-	FAUSTFLOAT fEntry6;
-	FAUSTFLOAT	*fEntry6_;
+	FAUSTFLOAT fEntry7;
+	FAUSTFLOAT	*fEntry7_;
 	double fRec41[2];
 	FAUSTFLOAT fHslider8;
 	FAUSTFLOAT	*fHslider8_;
@@ -573,14 +575,15 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 #define fEntry2 (*fEntry2_)
 #define fEntry3 (*fEntry3_)
 #define fHslider2 (*fHslider2_)
+#define fEntry4 (*fEntry4_)
 #define fHslider3 (*fHslider3_)
 #define fHslider4 (*fHslider4_)
 #define fHslider5 (*fHslider5_)
-#define fEntry4 (*fEntry4_)
 #define fEntry5 (*fEntry5_)
+#define fEntry6 (*fEntry6_)
 #define fHslider6 (*fHslider6_)
 #define fHslider7 (*fHslider7_)
-#define fEntry6 (*fEntry6_)
+#define fEntry7 (*fEntry7_)
 #define fHslider8 (*fHslider8_)
 	int iSlow0 = static_cast<double>(fEntry0) > 0.5;
 	double fSlow1 = 0.0010000000000000009 * static_cast<double>(fHslider0);
@@ -592,87 +595,89 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 	int iSlow7 = iSlow5 == 1;
 	int iSlow8 = static_cast<double>(fEntry3) > 0.5;
 	double fSlow9 = 0.0010000000000000009 * static_cast<double>(fHslider2);
-	double fSlow10 = 0.0010000000000000009 * static_cast<double>(fHslider3);
-	double fSlow11 = 0.0010000000000000009 * static_cast<double>(fHslider4);
-	double fSlow12 = 0.0010000000000000009 * static_cast<double>(fHslider5);
-	double fSlow13 = 0.0004999999999999449 * ((static_cast<double>(fEntry4) > 0.5) ? 1.0 : 0.0);
-	double fSlow14 = ((static_cast<double>(fEntry5) > 0.5) ? 1.0 : 0.0);
-	double fSlow15 = 0.0004999999999999449 * fSlow14;
-	double fSlow16 = 0.0010000000000000009 * static_cast<double>(fHslider6);
-	int iSlow17 = iSlow2 == 1;
-	double fSlow18 = std::max<double>(1.0, fConst0 * ((iSlow3) ? 0.0007 : ((iSlow17) ? 0.0047 : 0.0083)));
-	int iSlow19 = static_cast<int>(fSlow18);
-	int iSlow20 = std::min<int>(8193, std::max<int>(0, iSlow19 + 1));
-	double fSlow21 = std::floor(fSlow18);
-	double fSlow22 = fSlow18 - fSlow21;
-	double fSlow23 = fSlow21 + (1.0 - fSlow18);
-	int iSlow24 = std::min<int>(8193, std::max<int>(0, iSlow19));
-	double fSlow25 = ((iSlow3) ? 0.0011 : ((iSlow17) ? 0.0036 : 0.0127));
-	double fSlow26 = std::max<double>(1.0, fConst0 * fSlow25);
-	int iSlow27 = static_cast<int>(fSlow26);
-	int iSlow28 = std::min<int>(8193, std::max<int>(0, iSlow27 + 1));
-	double fSlow29 = std::floor(fSlow26);
-	double fSlow30 = fSlow26 - fSlow29;
-	double fSlow31 = fSlow29 + (1.0 - fSlow26);
-	int iSlow32 = std::min<int>(8193, std::max<int>(0, iSlow27));
-	double fSlow33 = ((iSlow3) ? 0.0017 : ((iSlow17) ? 0.0127 : 0.0181));
-	double fSlow34 = std::max<double>(1.0, fConst0 * fSlow33);
-	int iSlow35 = static_cast<int>(fSlow34);
-	int iSlow36 = std::min<int>(8193, std::max<int>(0, iSlow35 + 1));
-	double fSlow37 = std::floor(fSlow34);
-	double fSlow38 = fSlow34 - fSlow37;
-	double fSlow39 = fSlow37 + (1.0 - fSlow34);
-	int iSlow40 = std::min<int>(8193, std::max<int>(0, iSlow35));
-	double fSlow41 = 0.0010000000000000009 * static_cast<double>(fHslider7);
-	double fSlow42 = ((iSlow3) ? 0.041 : ((iSlow17) ? 0.043 : 0.079));
-	double fSlow43 = ((iSlow3) ? 0.0023 : ((iSlow17) ? 0.0093 : 0.0237));
-	double fSlow44 = std::max<double>(1.0, fConst0 * fSlow43);
-	int iSlow45 = static_cast<int>(fSlow44);
-	int iSlow46 = std::min<int>(8193, std::max<int>(0, iSlow45 + 1));
-	double fSlow47 = std::floor(fSlow44);
-	double fSlow48 = fSlow44 - fSlow47;
-	double fSlow49 = fSlow47 + (1.0 - fSlow44);
-	int iSlow50 = std::min<int>(8193, std::max<int>(0, iSlow45));
-	int iSlow51 = iSlow2 == 2;
-	double fSlow52 = ((iSlow3) ? 0.037 : ((iSlow17) ? 0.041 : 0.071));
-	double fSlow53 = ((iSlow3) ? 0.031 : ((iSlow17) ? 0.037 : 0.067));
-	double fSlow54 = ((iSlow3) ? 0.029 : ((iSlow17) ? 0.031 : 0.061));
-	double fSlow55 = ((iSlow3) ? 0.023 : ((iSlow17) ? 0.029 : 0.059));
-	double fSlow56 = ((iSlow3) ? 0.019 : ((iSlow17) ? 0.023 : 0.053));
-	double fSlow57 = ((iSlow3) ? 0.017 : ((iSlow17) ? 0.019 : 0.047));
-	double fSlow58 = ((iSlow3) ? 0.013 : ((iSlow17) ? 0.017 : 0.043));
-	double fSlow59 = ((static_cast<double>(fEntry6) > 0.5) ? 0.99998 : 0.9995);
-	double fSlow60 = fSlow14 * (1.0 - fSlow59);
-	double fSlow61 = 0.0010000000000000009 * static_cast<double>(fHslider8);
-	double fSlow62 = std::max<double>(1.0, fConst0 * (fSlow25 + 0.0002));
-	int iSlow63 = static_cast<int>(fSlow62);
-	int iSlow64 = std::min<int>(8193, std::max<int>(0, iSlow63 + 1));
-	double fSlow65 = std::floor(fSlow62);
-	double fSlow66 = fSlow62 - fSlow65;
-	double fSlow67 = fSlow65 + (1.0 - fSlow62);
-	int iSlow68 = std::min<int>(8193, std::max<int>(0, iSlow63));
-	double fSlow69 = std::max<double>(1.0, fConst0 * (fSlow33 + 0.0005));
-	int iSlow70 = static_cast<int>(fSlow69);
-	int iSlow71 = std::min<int>(8193, std::max<int>(0, iSlow70 + 1));
-	double fSlow72 = std::floor(fSlow69);
-	double fSlow73 = fSlow69 - fSlow72;
-	double fSlow74 = fSlow72 + (1.0 - fSlow69);
-	int iSlow75 = std::min<int>(8193, std::max<int>(0, iSlow70));
-	double fSlow76 = fSlow42 + 0.0007;
-	double fSlow77 = std::max<double>(1.0, fConst0 * (fSlow43 + 0.0008));
-	int iSlow78 = static_cast<int>(fSlow77);
-	int iSlow79 = std::min<int>(8193, std::max<int>(0, iSlow78 + 1));
-	double fSlow80 = std::floor(fSlow77);
-	double fSlow81 = fSlow77 - fSlow80;
-	double fSlow82 = fSlow80 + (1.0 - fSlow77);
-	int iSlow83 = std::min<int>(8193, std::max<int>(0, iSlow78));
-	double fSlow84 = fSlow52 + 0.0007;
-	double fSlow85 = fSlow53 + 0.0007;
+	double fSlow10 = static_cast<double>(fEntry4);
+	double fSlow11 = ((fSlow10 == 0.0) ? 0.25 : ((fSlow10 == 1.0) ? 0.3333333333333333 : ((fSlow10 == 2.0) ? 0.5 : ((fSlow10 == 3.0) ? 1.0 : ((fSlow10 == 4.0) ? 2.0 : ((fSlow10 == 5.0) ? 3.0 : 4.0))))));
+	double fSlow12 = 0.0010000000000000009 * static_cast<double>(fHslider3);
+	double fSlow13 = 0.0010000000000000009 * static_cast<double>(fHslider4);
+	double fSlow14 = 0.0010000000000000009 * static_cast<double>(fHslider5);
+	double fSlow15 = 0.0004999999999999449 * ((static_cast<double>(fEntry5) > 0.5) ? 1.0 : 0.0);
+	double fSlow16 = ((static_cast<double>(fEntry6) > 0.5) ? 1.0 : 0.0);
+	double fSlow17 = 0.0004999999999999449 * fSlow16;
+	double fSlow18 = 0.0010000000000000009 * static_cast<double>(fHslider6);
+	int iSlow19 = iSlow2 == 1;
+	double fSlow20 = std::max<double>(1.0, fConst0 * ((iSlow3) ? 0.0007 : ((iSlow19) ? 0.0047 : 0.0083)));
+	int iSlow21 = static_cast<int>(fSlow20);
+	int iSlow22 = std::min<int>(8193, std::max<int>(0, iSlow21 + 1));
+	double fSlow23 = std::floor(fSlow20);
+	double fSlow24 = fSlow20 - fSlow23;
+	double fSlow25 = fSlow23 + (1.0 - fSlow20);
+	int iSlow26 = std::min<int>(8193, std::max<int>(0, iSlow21));
+	double fSlow27 = ((iSlow3) ? 0.0011 : ((iSlow19) ? 0.0036 : 0.0127));
+	double fSlow28 = std::max<double>(1.0, fConst0 * fSlow27);
+	int iSlow29 = static_cast<int>(fSlow28);
+	int iSlow30 = std::min<int>(8193, std::max<int>(0, iSlow29 + 1));
+	double fSlow31 = std::floor(fSlow28);
+	double fSlow32 = fSlow28 - fSlow31;
+	double fSlow33 = fSlow31 + (1.0 - fSlow28);
+	int iSlow34 = std::min<int>(8193, std::max<int>(0, iSlow29));
+	double fSlow35 = ((iSlow3) ? 0.0017 : ((iSlow19) ? 0.0127 : 0.0181));
+	double fSlow36 = std::max<double>(1.0, fConst0 * fSlow35);
+	int iSlow37 = static_cast<int>(fSlow36);
+	int iSlow38 = std::min<int>(8193, std::max<int>(0, iSlow37 + 1));
+	double fSlow39 = std::floor(fSlow36);
+	double fSlow40 = fSlow36 - fSlow39;
+	double fSlow41 = fSlow39 + (1.0 - fSlow36);
+	int iSlow42 = std::min<int>(8193, std::max<int>(0, iSlow37));
+	double fSlow43 = 0.0010000000000000009 * static_cast<double>(fHslider7);
+	double fSlow44 = ((iSlow3) ? 0.041 : ((iSlow19) ? 0.043 : 0.079));
+	double fSlow45 = ((iSlow3) ? 0.0023 : ((iSlow19) ? 0.0093 : 0.0237));
+	double fSlow46 = std::max<double>(1.0, fConst0 * fSlow45);
+	int iSlow47 = static_cast<int>(fSlow46);
+	int iSlow48 = std::min<int>(8193, std::max<int>(0, iSlow47 + 1));
+	double fSlow49 = std::floor(fSlow46);
+	double fSlow50 = fSlow46 - fSlow49;
+	double fSlow51 = fSlow49 + (1.0 - fSlow46);
+	int iSlow52 = std::min<int>(8193, std::max<int>(0, iSlow47));
+	int iSlow53 = iSlow2 == 2;
+	double fSlow54 = ((iSlow3) ? 0.037 : ((iSlow19) ? 0.041 : 0.071));
+	double fSlow55 = ((iSlow3) ? 0.031 : ((iSlow19) ? 0.037 : 0.067));
+	double fSlow56 = ((iSlow3) ? 0.029 : ((iSlow19) ? 0.031 : 0.061));
+	double fSlow57 = ((iSlow3) ? 0.023 : ((iSlow19) ? 0.029 : 0.059));
+	double fSlow58 = ((iSlow3) ? 0.019 : ((iSlow19) ? 0.023 : 0.053));
+	double fSlow59 = ((iSlow3) ? 0.017 : ((iSlow19) ? 0.019 : 0.047));
+	double fSlow60 = ((iSlow3) ? 0.013 : ((iSlow19) ? 0.017 : 0.043));
+	double fSlow61 = ((static_cast<double>(fEntry7) > 0.5) ? 0.99998 : 0.9995);
+	double fSlow62 = fSlow16 * (1.0 - fSlow61);
+	double fSlow63 = 0.0010000000000000009 * static_cast<double>(fHslider8);
+	double fSlow64 = std::max<double>(1.0, fConst0 * (fSlow27 + 0.0002));
+	int iSlow65 = static_cast<int>(fSlow64);
+	int iSlow66 = std::min<int>(8193, std::max<int>(0, iSlow65 + 1));
+	double fSlow67 = std::floor(fSlow64);
+	double fSlow68 = fSlow64 - fSlow67;
+	double fSlow69 = fSlow67 + (1.0 - fSlow64);
+	int iSlow70 = std::min<int>(8193, std::max<int>(0, iSlow65));
+	double fSlow71 = std::max<double>(1.0, fConst0 * (fSlow35 + 0.0005));
+	int iSlow72 = static_cast<int>(fSlow71);
+	int iSlow73 = std::min<int>(8193, std::max<int>(0, iSlow72 + 1));
+	double fSlow74 = std::floor(fSlow71);
+	double fSlow75 = fSlow71 - fSlow74;
+	double fSlow76 = fSlow74 + (1.0 - fSlow71);
+	int iSlow77 = std::min<int>(8193, std::max<int>(0, iSlow72));
+	double fSlow78 = fSlow44 + 0.0007;
+	double fSlow79 = std::max<double>(1.0, fConst0 * (fSlow45 + 0.0008));
+	int iSlow80 = static_cast<int>(fSlow79);
+	int iSlow81 = std::min<int>(8193, std::max<int>(0, iSlow80 + 1));
+	double fSlow82 = std::floor(fSlow79);
+	double fSlow83 = fSlow79 - fSlow82;
+	double fSlow84 = fSlow82 + (1.0 - fSlow79);
+	int iSlow85 = std::min<int>(8193, std::max<int>(0, iSlow80));
 	double fSlow86 = fSlow54 + 0.0007;
 	double fSlow87 = fSlow55 + 0.0007;
 	double fSlow88 = fSlow56 + 0.0007;
 	double fSlow89 = fSlow57 + 0.0007;
 	double fSlow90 = fSlow58 + 0.0007;
+	double fSlow91 = fSlow59 + 0.0007;
+	double fSlow92 = fSlow60 + 0.0007;
 	for (int i0 = 0; i0 < count; i0 = i0 + 1) {
 		iVec0[0] = 1;
 		fRec0[0] = fSlow1 + 0.999 * fRec0[1];
@@ -689,15 +694,15 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 		int iTemp8 = 1 - iVec0[1];
 		fRec9[0] = fSlow9 + 0.999 * fRec9[1];
 		int iTemp9 = static_cast<int>(0.6000000000000001 * fRec9[0] + 0.5);
-		fRec10[0] = fSlow10 + 0.999 * fRec10[1];
-		double fTemp10 = ((iTemp8) ? 0.0 : fRec8[1] + fConst5 * ((iSlow8) ? 0.016666666666666666 * fRec10[0] * ((iTemp9 == 0) ? 0.25 : ((iTemp9 == 1) ? 0.3333333333333333 : ((iTemp9 == 2) ? 0.5 : ((iTemp9 == 3) ? 1.0 : ((iTemp9 == 4) ? 2.0 : ((iTemp9 == 5) ? 3.0 : 4.0)))))) : std::pow(16.0, 0.1 * fRec9[0])));
+		fRec10[0] = fSlow12 + 0.999 * fRec10[1];
+		double fTemp10 = ((iTemp8) ? 0.0 : fRec8[1] + fConst5 * ((iSlow8) ? 0.016666666666666666 * fRec10[0] * fSlow11 * ((iTemp9 == 0) ? 0.25 : ((iTemp9 == 1) ? 0.3333333333333333 : ((iTemp9 == 2) ? 0.5 : ((iTemp9 == 3) ? 1.0 : ((iTemp9 == 4) ? 2.0 : ((iTemp9 == 5) ? 3.0 : 4.0)))))) : std::pow(16.0, 0.1 * fRec9[0])));
 		fRec8[0] = fTemp10 - std::floor(fTemp10);
 		double fTemp11 = ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec8[0]), 65535))] + 1.0;
 		double fTemp12 = 0.5 * fTemp11;
 		double fTemp13 = std::pow(std::max<double>(0.0, 1.1111111111111112 * (fTemp12 + -0.1)), 1.5);
 		double fTemp14 = ((fTemp13 > fRec6[1]) ? fConst7 : fConst6);
 		fRec6[0] = fTemp13 * fTemp14 + fRec6[1] * (1.0 - fTemp14);
-		fRec11[0] = fSlow11 + 0.999 * fRec11[1];
+		fRec11[0] = fSlow13 + 0.999 * fRec11[1];
 		double fTemp15 = 1.0 - 0.1 * fRec11[0] * (1.0 - std::pow(fRec6[0], 0.55));
 		double fTemp16 = 0.010000000000000002 * fRec11[0];
 		double fTemp17 = tanh(fTemp16);
@@ -707,14 +712,14 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 		fRec12[0] = -(fConst10 * (fConst9 * fRec12[1] - fConst8 * (fTemp7 - fVec1[1])));
 		double fTemp21 = fRec11[0] * (0.05 * fTemp11 + -0.1) + 1.0;
 		fRec13[0] = -(fConst13 * (fConst12 * fRec13[1] - (fTemp7 + fVec1[1])));
-		fRec14[0] = fSlow12 + 0.999 * fRec14[1];
+		fRec14[0] = fSlow14 + 0.999 * fRec14[1];
 		double fTemp22 = std::pow(1e+01, 0.030000000000000006 * (fRec14[0] + -5.0));
-		fRec15[0] = fSlow13 + 0.9995 * fRec15[1];
+		fRec15[0] = fSlow15 + 0.9995 * fRec15[1];
 		double fTemp23 = ((iSlow0) ? fTemp7 + fRec15[0] * (fTemp22 * ((iSlow6) ? fRec13[0] * fTemp21 + fRec12[0] * fTemp20 : ((iSlow7) ? tanh(fTemp7 * fTemp19 * fTemp18 + fTemp16) - fTemp17 : fTemp7 * fTemp15)) - fTemp7) : fTemp7);
-		fRec16[0] = fSlow15 + 0.9995 * fRec16[1];
+		fRec16[0] = fSlow17 + 0.9995 * fRec16[1];
 		double fTemp24 = fRec16[0] * fTemp23;
 		fVec3[IOTA0 & 65535] = fTemp24;
-		fRec17[0] = fSlow16 + 0.999 * fRec17[1];
+		fRec17[0] = fSlow18 + 0.999 * fRec17[1];
 		double fTemp25 = std::max<double>(1.0, fConst14 * fRec17[0]);
 		int iTemp26 = static_cast<int>(fTemp25);
 		int iTemp27 = std::min<int>(49153, std::max<int>(0, iTemp26 + 1));
@@ -742,22 +747,22 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 		fVec9[IOTA0 & 1023] = fTemp43;
 		double fTemp44 = ((iSlow3) ? fConst56 * fVec9[(IOTA0 - iConst55) & 1023] + fConst54 * fVec9[(IOTA0 - iConst52) & 1023] - 0.35 * (fTemp42 - fTemp41) : fTemp32);
 		fVec10[IOTA0 & 2047] = fTemp44;
-		double fTemp45 = fVec10[(IOTA0 - iSlow24) & 2047] * fSlow23 + fSlow22 * fVec10[(IOTA0 - iSlow20) & 2047] - 0.62 * fTemp44;
+		double fTemp45 = fVec10[(IOTA0 - iSlow26) & 2047] * fSlow25 + fSlow24 * fVec10[(IOTA0 - iSlow22) & 2047] - 0.62 * fTemp44;
 		fVec11[IOTA0 & 4095] = fTemp45;
-		double fTemp46 = fVec11[(IOTA0 - iSlow32) & 4095] * fSlow31 + fSlow30 * fVec11[(IOTA0 - iSlow28) & 4095] - 0.6 * fTemp45;
+		double fTemp46 = fVec11[(IOTA0 - iSlow34) & 4095] * fSlow33 + fSlow32 * fVec11[(IOTA0 - iSlow30) & 4095] - 0.6 * fTemp45;
 		fVec12[IOTA0 & 4095] = fTemp46;
-		double fTemp47 = fVec12[(IOTA0 - iSlow40) & 4095] * fSlow39 + fSlow38 * fVec12[(IOTA0 - iSlow36) & 4095] - 0.58 * fTemp46;
+		double fTemp47 = fVec12[(IOTA0 - iSlow42) & 4095] * fSlow41 + fSlow40 * fVec12[(IOTA0 - iSlow38) & 4095] - 0.58 * fTemp46;
 		fVec13[IOTA0 & 8191] = fTemp47;
 		double fTemp48 = 0.56 * fTemp47;
-		fRec18[0] = fSlow41 + 0.999 * fRec18[1];
+		fRec18[0] = fSlow43 + 0.999 * fRec18[1];
 		double fTemp49 = 0.1 * fRec18[0];
-		double fTemp50 = ((iSlow3) ? 0.4 * fRec18[0] + 1.0 : ((iSlow17) ? 0.8 * std::pow(62.5, fTemp49) : 1.2 * std::pow(66.66666666666667, fTemp49)));
-		double fTemp51 = fVec13[(IOTA0 - iSlow50) & 8191] * fSlow49 + fSlow48 * fVec13[(IOTA0 - iSlow46) & 8191];
-		double fTemp52 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow42 / fTemp50)))) * fRec4[1] - fTemp48;
+		double fTemp50 = ((iSlow3) ? 0.4 * fRec18[0] + 1.0 : ((iSlow19) ? 0.8 * std::pow(62.5, fTemp49) : 1.2 * std::pow(66.66666666666667, fTemp49)));
+		double fTemp51 = fVec13[(IOTA0 - iSlow52) & 8191] * fSlow51 + fSlow50 * fVec13[(IOTA0 - iSlow48) & 8191];
+		double fTemp52 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow44 / fTemp50)))) * fRec4[1] - fTemp48;
 		fVec14[IOTA0 & 16383] = fTemp52;
 		double fTemp53 = ((iTemp8) ? 0.0 : fConst57 + fRec19[1]);
 		fRec19[0] = fTemp53 - std::floor(fTemp53);
-		double fTemp54 = std::max<double>(1.0, fConst0 * fSlow42 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec19[0]), 65535))] + 1.0 : 1.0));
+		double fTemp54 = std::max<double>(1.0, fConst0 * fSlow44 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec19[0]), 65535))] + 1.0 : 1.0));
 		int iTemp55 = static_cast<int>(fTemp54);
 		double fTemp56 = std::floor(fTemp54);
 		double fTemp57 = fVec14[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp55))) & 16383] * (fTemp56 + (1.0 - fTemp54)) + (fTemp54 - fTemp56) * fVec14[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp55 + 1))) & 16383];
@@ -765,77 +770,77 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 		double fTemp58 = 1.0 - fTemp5;
 		fRec5[0] = -((fTemp58 * fRec5[1] - (fTemp57 + fVec15[1])) / fTemp6);
 		fRec4[0] = fRec5[0];
-		double fTemp59 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow52 / fTemp50)))) * fRec20[1] - fTemp48;
+		double fTemp59 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow54 / fTemp50)))) * fRec20[1] - fTemp48;
 		fVec16[IOTA0 & 16383] = fTemp59;
 		double fTemp60 = ((iTemp8) ? 0.0 : fConst58 + fRec22[1]);
 		fRec22[0] = fTemp60 - std::floor(fTemp60);
-		double fTemp61 = std::max<double>(1.0, fConst0 * fSlow52 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec22[0]), 65535))] + 1.0 : 1.0));
+		double fTemp61 = std::max<double>(1.0, fConst0 * fSlow54 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec22[0]), 65535))] + 1.0 : 1.0));
 		int iTemp62 = static_cast<int>(fTemp61);
 		double fTemp63 = std::floor(fTemp61);
 		double fTemp64 = fVec16[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp62))) & 16383] * (fTemp63 + (1.0 - fTemp61)) + (fTemp61 - fTemp63) * fVec16[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp62 + 1))) & 16383];
 		fVec17[0] = fTemp64;
 		fRec21[0] = -((fTemp58 * fRec21[1] - (fTemp64 + fVec17[1])) / fTemp6);
 		fRec20[0] = fRec21[0];
-		double fTemp65 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow53 / fTemp50)))) * fRec23[1] - fTemp48;
+		double fTemp65 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow55 / fTemp50)))) * fRec23[1] - fTemp48;
 		fVec18[IOTA0 & 16383] = fTemp65;
 		double fTemp66 = ((iTemp8) ? 0.0 : fConst59 + fRec25[1]);
 		fRec25[0] = fTemp66 - std::floor(fTemp66);
-		double fTemp67 = std::max<double>(1.0, fConst0 * fSlow53 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec25[0]), 65535))] + 1.0 : 1.0));
+		double fTemp67 = std::max<double>(1.0, fConst0 * fSlow55 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec25[0]), 65535))] + 1.0 : 1.0));
 		int iTemp68 = static_cast<int>(fTemp67);
 		double fTemp69 = std::floor(fTemp67);
 		double fTemp70 = fVec18[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp68))) & 16383] * (fTemp69 + (1.0 - fTemp67)) + (fTemp67 - fTemp69) * fVec18[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp68 + 1))) & 16383];
 		fVec19[0] = fTemp70;
 		fRec24[0] = -((fTemp58 * fRec24[1] - (fTemp70 + fVec19[1])) / fTemp6);
 		fRec23[0] = fRec24[0];
-		double fTemp71 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow54 / fTemp50)))) * fRec26[1] - fTemp48;
+		double fTemp71 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow56 / fTemp50)))) * fRec26[1] - fTemp48;
 		fVec20[IOTA0 & 16383] = fTemp71;
 		double fTemp72 = ((iTemp8) ? 0.0 : fConst60 + fRec28[1]);
 		fRec28[0] = fTemp72 - std::floor(fTemp72);
-		double fTemp73 = std::max<double>(1.0, fConst0 * fSlow54 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec28[0]), 65535))] + 1.0 : 1.0));
+		double fTemp73 = std::max<double>(1.0, fConst0 * fSlow56 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec28[0]), 65535))] + 1.0 : 1.0));
 		int iTemp74 = static_cast<int>(fTemp73);
 		double fTemp75 = std::floor(fTemp73);
 		double fTemp76 = fVec20[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp74))) & 16383] * (fTemp75 + (1.0 - fTemp73)) + (fTemp73 - fTemp75) * fVec20[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp74 + 1))) & 16383];
 		fVec21[0] = fTemp76;
 		fRec27[0] = -((fTemp58 * fRec27[1] - (fTemp76 + fVec21[1])) / fTemp6);
 		fRec26[0] = fRec27[0];
-		double fTemp77 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow55 / fTemp50)))) * fRec29[1] - fTemp48;
+		double fTemp77 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow57 / fTemp50)))) * fRec29[1] - fTemp48;
 		fVec22[IOTA0 & 16383] = fTemp77;
 		double fTemp78 = ((iTemp8) ? 0.0 : fConst61 + fRec31[1]);
 		fRec31[0] = fTemp78 - std::floor(fTemp78);
-		double fTemp79 = std::max<double>(1.0, fConst0 * fSlow55 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec31[0]), 65535))] + 1.0 : 1.0));
+		double fTemp79 = std::max<double>(1.0, fConst0 * fSlow57 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec31[0]), 65535))] + 1.0 : 1.0));
 		int iTemp80 = static_cast<int>(fTemp79);
 		double fTemp81 = std::floor(fTemp79);
 		double fTemp82 = fVec22[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp80))) & 16383] * (fTemp81 + (1.0 - fTemp79)) + (fTemp79 - fTemp81) * fVec22[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp80 + 1))) & 16383];
 		fVec23[0] = fTemp82;
 		fRec30[0] = -((fTemp58 * fRec30[1] - (fTemp82 + fVec23[1])) / fTemp6);
 		fRec29[0] = fRec30[0];
-		double fTemp83 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow56 / fTemp50)))) * fRec32[1] - fTemp48;
+		double fTemp83 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow58 / fTemp50)))) * fRec32[1] - fTemp48;
 		fVec24[IOTA0 & 16383] = fTemp83;
 		double fTemp84 = ((iTemp8) ? 0.0 : fConst62 + fRec34[1]);
 		fRec34[0] = fTemp84 - std::floor(fTemp84);
-		double fTemp85 = std::max<double>(1.0, fConst0 * fSlow56 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec34[0]), 65535))] + 1.0 : 1.0));
+		double fTemp85 = std::max<double>(1.0, fConst0 * fSlow58 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec34[0]), 65535))] + 1.0 : 1.0));
 		int iTemp86 = static_cast<int>(fTemp85);
 		double fTemp87 = std::floor(fTemp85);
 		double fTemp88 = fVec24[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp86))) & 16383] * (fTemp87 + (1.0 - fTemp85)) + (fTemp85 - fTemp87) * fVec24[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp86 + 1))) & 16383];
 		fVec25[0] = fTemp88;
 		fRec33[0] = -((fTemp58 * fRec33[1] - (fTemp88 + fVec25[1])) / fTemp6);
 		fRec32[0] = fRec33[0];
-		double fTemp89 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow57 / fTemp50)))) * fRec35[1] - fTemp48;
+		double fTemp89 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow59 / fTemp50)))) * fRec35[1] - fTemp48;
 		fVec26[IOTA0 & 16383] = fTemp89;
 		double fTemp90 = ((iTemp8) ? 0.0 : fConst63 + fRec37[1]);
 		fRec37[0] = fTemp90 - std::floor(fTemp90);
-		double fTemp91 = std::max<double>(1.0, fConst0 * fSlow57 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec37[0]), 65535))] + 1.0 : 1.0));
+		double fTemp91 = std::max<double>(1.0, fConst0 * fSlow59 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec37[0]), 65535))] + 1.0 : 1.0));
 		int iTemp92 = static_cast<int>(fTemp91);
 		double fTemp93 = std::floor(fTemp91);
 		double fTemp94 = fVec26[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp92))) & 16383] * (fTemp93 + (1.0 - fTemp91)) + (fTemp91 - fTemp93) * fVec26[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp92 + 1))) & 16383];
 		fVec27[0] = fTemp94;
 		fRec36[0] = -((fTemp58 * fRec36[1] - (fTemp94 + fVec27[1])) / fTemp6);
 		fRec35[0] = fRec36[0];
-		double fTemp95 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow58 / fTemp50)))) * fRec38[1] - fTemp48;
+		double fTemp95 = fTemp51 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow60 / fTemp50)))) * fRec38[1] - fTemp48;
 		fVec28[IOTA0 & 16383] = fTemp95;
 		double fTemp96 = ((iTemp8) ? 0.0 : fConst64 + fRec40[1]);
 		fRec40[0] = fTemp96 - std::floor(fTemp96);
-		double fTemp97 = std::max<double>(1.0, fConst0 * fSlow58 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec40[0]), 65535))] + 1.0 : 1.0));
+		double fTemp97 = std::max<double>(1.0, fConst0 * fSlow60 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec40[0]), 65535))] + 1.0 : 1.0));
 		int iTemp98 = static_cast<int>(fTemp97);
 		double fTemp99 = std::floor(fTemp97);
 		double fTemp100 = fVec28[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp98))) & 16383] * (fTemp99 + (1.0 - fTemp97)) + (fTemp97 - fTemp99) * fVec28[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp98 + 1))) & 16383];
@@ -847,10 +852,10 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 		fRec3[0] = fConst66 * (fConst65 * (fTemp101 - fVec30[1]) - fConst4 * fRec3[1]);
 		double fTemp102 = 1.0 - fTemp3;
 		fRec1[0] = -((fRec1[1] * fTemp102 - (fRec3[0] + fRec3[1])) / fTemp4);
-		fRec41[0] = fSlow60 + fSlow59 * fRec41[1];
+		fRec41[0] = fSlow62 + fSlow61 * fRec41[1];
 		double fTemp103 = 1.0 - fRec41[0] * fTemp0;
 		double fTemp104 = fTemp103 * fTemp23 + fRec41[0] * fRec1[0] * fTemp0;
-		fRec42[0] = fSlow61 + 0.999 * fRec42[1];
+		fRec42[0] = fSlow63 + 0.999 * fRec42[1];
 		double fTemp105 = fRec41[0] * (std::pow(1e+01, 0.030000000000000006 * (fRec42[0] + -5.0)) + -1.0) + 1.0;
 		double fTemp106 = fTemp105 * fTemp104;
 		fVec31[0] = fTemp106;
@@ -886,96 +891,96 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 		fVec39[IOTA0 & 1023] = fTemp123;
 		double fTemp124 = ((iSlow3) ? fConst56 * fVec39[(IOTA0 - iConst55) & 1023] + fConst54 * fVec39[(IOTA0 - iConst52) & 1023] - 0.35 * (fTemp122 - fTemp121) : fTemp112);
 		fVec40[IOTA0 & 2047] = fTemp124;
-		double fTemp125 = fSlow23 * fVec40[(IOTA0 - iSlow24) & 2047] + fSlow22 * fVec40[(IOTA0 - iSlow20) & 2047] - 0.62 * fTemp124;
+		double fTemp125 = fSlow25 * fVec40[(IOTA0 - iSlow26) & 2047] + fSlow24 * fVec40[(IOTA0 - iSlow22) & 2047] - 0.62 * fTemp124;
 		fVec41[IOTA0 & 4095] = fTemp125;
-		double fTemp126 = fVec41[(IOTA0 - iSlow68) & 4095] * fSlow67 + fSlow66 * fVec41[(IOTA0 - iSlow64) & 4095] - 0.6 * fTemp125;
+		double fTemp126 = fVec41[(IOTA0 - iSlow70) & 4095] * fSlow69 + fSlow68 * fVec41[(IOTA0 - iSlow66) & 4095] - 0.6 * fTemp125;
 		fVec42[IOTA0 & 4095] = fTemp126;
-		double fTemp127 = fVec42[(IOTA0 - iSlow75) & 4095] * fSlow74 + fSlow73 * fVec42[(IOTA0 - iSlow71) & 4095] - 0.58 * fTemp126;
+		double fTemp127 = fVec42[(IOTA0 - iSlow77) & 4095] * fSlow76 + fSlow75 * fVec42[(IOTA0 - iSlow73) & 4095] - 0.58 * fTemp126;
 		fVec43[IOTA0 & 8191] = fTemp127;
 		double fTemp128 = 0.56 * fTemp127;
-		double fTemp129 = fVec43[(IOTA0 - iSlow83) & 8191] * fSlow82 + fSlow81 * fVec43[(IOTA0 - iSlow79) & 8191];
-		double fTemp130 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow76 / fTemp50)))) * fRec47[1] - fTemp128;
+		double fTemp129 = fVec43[(IOTA0 - iSlow85) & 8191] * fSlow84 + fSlow83 * fVec43[(IOTA0 - iSlow81) & 8191];
+		double fTemp130 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow78 / fTemp50)))) * fRec47[1] - fTemp128;
 		fVec44[IOTA0 & 16383] = fTemp130;
 		double fTemp131 = ((iTemp8) ? 0.0 : fConst67 + fRec51[1]);
 		fRec51[0] = fTemp131 - std::floor(fTemp131);
-		double fTemp132 = std::max<double>(1.0, fConst0 * fSlow76 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec51[0]), 65535))] + 1.0 : 1.0));
+		double fTemp132 = std::max<double>(1.0, fConst0 * fSlow78 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec51[0]), 65535))] + 1.0 : 1.0));
 		int iTemp133 = static_cast<int>(fTemp132);
 		double fTemp134 = std::floor(fTemp132);
 		double fTemp135 = fVec44[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp133))) & 16383] * (fTemp134 + (1.0 - fTemp132)) + (fTemp132 - fTemp134) * fVec44[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp133 + 1))) & 16383];
 		fVec45[0] = fTemp135;
 		fRec48[0] = -((fTemp58 * fRec48[1] - (fTemp135 + fVec45[1])) / fTemp6);
 		fRec47[0] = fRec48[0];
-		double fTemp136 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow84 / fTemp50)))) * fRec52[1] - fTemp128;
+		double fTemp136 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow86 / fTemp50)))) * fRec52[1] - fTemp128;
 		fVec46[IOTA0 & 16383] = fTemp136;
 		double fTemp137 = ((iTemp8) ? 0.0 : fConst68 + fRec54[1]);
 		fRec54[0] = fTemp137 - std::floor(fTemp137);
-		double fTemp138 = std::max<double>(1.0, fConst0 * fSlow84 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec54[0]), 65535))] + 1.0 : 1.0));
+		double fTemp138 = std::max<double>(1.0, fConst0 * fSlow86 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec54[0]), 65535))] + 1.0 : 1.0));
 		int iTemp139 = static_cast<int>(fTemp138);
 		double fTemp140 = std::floor(fTemp138);
 		double fTemp141 = fVec46[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp139))) & 16383] * (fTemp140 + (1.0 - fTemp138)) + (fTemp138 - fTemp140) * fVec46[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp139 + 1))) & 16383];
 		fVec47[0] = fTemp141;
 		fRec53[0] = -((fTemp58 * fRec53[1] - (fTemp141 + fVec47[1])) / fTemp6);
 		fRec52[0] = fRec53[0];
-		double fTemp142 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow85 / fTemp50)))) * fRec55[1] - fTemp128;
+		double fTemp142 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow87 / fTemp50)))) * fRec55[1] - fTemp128;
 		fVec48[IOTA0 & 16383] = fTemp142;
 		double fTemp143 = ((iTemp8) ? 0.0 : fConst69 + fRec57[1]);
 		fRec57[0] = fTemp143 - std::floor(fTemp143);
-		double fTemp144 = std::max<double>(1.0, fConst0 * fSlow85 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec57[0]), 65535))] + 1.0 : 1.0));
+		double fTemp144 = std::max<double>(1.0, fConst0 * fSlow87 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec57[0]), 65535))] + 1.0 : 1.0));
 		int iTemp145 = static_cast<int>(fTemp144);
 		double fTemp146 = std::floor(fTemp144);
 		double fTemp147 = fVec48[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp145))) & 16383] * (fTemp146 + (1.0 - fTemp144)) + (fTemp144 - fTemp146) * fVec48[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp145 + 1))) & 16383];
 		fVec49[0] = fTemp147;
 		fRec56[0] = -((fTemp58 * fRec56[1] - (fTemp147 + fVec49[1])) / fTemp6);
 		fRec55[0] = fRec56[0];
-		double fTemp148 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow86 / fTemp50)))) * fRec58[1] - fTemp128;
+		double fTemp148 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow88 / fTemp50)))) * fRec58[1] - fTemp128;
 		fVec50[IOTA0 & 16383] = fTemp148;
 		double fTemp149 = ((iTemp8) ? 0.0 : fConst70 + fRec60[1]);
 		fRec60[0] = fTemp149 - std::floor(fTemp149);
-		double fTemp150 = std::max<double>(1.0, fConst0 * fSlow86 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec60[0]), 65535))] + 1.0 : 1.0));
+		double fTemp150 = std::max<double>(1.0, fConst0 * fSlow88 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec60[0]), 65535))] + 1.0 : 1.0));
 		int iTemp151 = static_cast<int>(fTemp150);
 		double fTemp152 = std::floor(fTemp150);
 		double fTemp153 = fVec50[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp151))) & 16383] * (fTemp152 + (1.0 - fTemp150)) + (fTemp150 - fTemp152) * fVec50[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp151 + 1))) & 16383];
 		fVec51[0] = fTemp153;
 		fRec59[0] = -((fTemp58 * fRec59[1] - (fTemp153 + fVec51[1])) / fTemp6);
 		fRec58[0] = fRec59[0];
-		double fTemp154 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow87 / fTemp50)))) * fRec61[1] - fTemp128;
+		double fTemp154 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow89 / fTemp50)))) * fRec61[1] - fTemp128;
 		fVec52[IOTA0 & 16383] = fTemp154;
 		double fTemp155 = ((iTemp8) ? 0.0 : fConst71 + fRec63[1]);
 		fRec63[0] = fTemp155 - std::floor(fTemp155);
-		double fTemp156 = std::max<double>(1.0, fConst0 * fSlow87 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec63[0]), 65535))] + 1.0 : 1.0));
+		double fTemp156 = std::max<double>(1.0, fConst0 * fSlow89 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec63[0]), 65535))] + 1.0 : 1.0));
 		int iTemp157 = static_cast<int>(fTemp156);
 		double fTemp158 = std::floor(fTemp156);
 		double fTemp159 = fVec52[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp157))) & 16383] * (fTemp158 + (1.0 - fTemp156)) + (fTemp156 - fTemp158) * fVec52[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp157 + 1))) & 16383];
 		fVec53[0] = fTemp159;
 		fRec62[0] = -((fTemp58 * fRec62[1] - (fTemp159 + fVec53[1])) / fTemp6);
 		fRec61[0] = fRec62[0];
-		double fTemp160 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow88 / fTemp50)))) * fRec64[1] - fTemp128;
+		double fTemp160 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow90 / fTemp50)))) * fRec64[1] - fTemp128;
 		fVec54[IOTA0 & 16383] = fTemp160;
 		double fTemp161 = ((iTemp8) ? 0.0 : fConst72 + fRec66[1]);
 		fRec66[0] = fTemp161 - std::floor(fTemp161);
-		double fTemp162 = std::max<double>(1.0, fConst0 * fSlow88 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec66[0]), 65535))] + 1.0 : 1.0));
+		double fTemp162 = std::max<double>(1.0, fConst0 * fSlow90 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec66[0]), 65535))] + 1.0 : 1.0));
 		int iTemp163 = static_cast<int>(fTemp162);
 		double fTemp164 = std::floor(fTemp162);
 		double fTemp165 = fVec54[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp163))) & 16383] * (fTemp164 + (1.0 - fTemp162)) + (fTemp162 - fTemp164) * fVec54[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp163 + 1))) & 16383];
 		fVec55[0] = fTemp165;
 		fRec65[0] = -((fTemp58 * fRec65[1] - (fTemp165 + fVec55[1])) / fTemp6);
 		fRec64[0] = fRec65[0];
-		double fTemp166 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow89 / fTemp50)))) * fRec67[1] - fTemp128;
+		double fTemp166 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow91 / fTemp50)))) * fRec67[1] - fTemp128;
 		fVec56[IOTA0 & 16383] = fTemp166;
 		double fTemp167 = ((iTemp8) ? 0.0 : fConst73 + fRec69[1]);
 		fRec69[0] = fTemp167 - std::floor(fTemp167);
-		double fTemp168 = std::max<double>(1.0, fConst0 * fSlow89 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec69[0]), 65535))] + 1.0 : 1.0));
+		double fTemp168 = std::max<double>(1.0, fConst0 * fSlow91 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec69[0]), 65535))] + 1.0 : 1.0));
 		int iTemp169 = static_cast<int>(fTemp168);
 		double fTemp170 = std::floor(fTemp168);
 		double fTemp171 = fVec56[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp169))) & 16383] * (fTemp170 + (1.0 - fTemp168)) + (fTemp168 - fTemp170) * fVec56[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp169 + 1))) & 16383];
 		fVec57[0] = fTemp171;
 		fRec68[0] = -((fTemp58 * fRec68[1] - (fTemp171 + fVec57[1])) / fTemp6);
 		fRec67[0] = fRec68[0];
-		double fTemp172 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow90 / fTemp50)))) * fRec70[1] - fTemp128;
+		double fTemp172 = fTemp129 + std::min<double>(0.9995, std::pow(1e+01, -(3.0 * (fSlow92 / fTemp50)))) * fRec70[1] - fTemp128;
 		fVec58[IOTA0 & 16383] = fTemp172;
 		double fTemp173 = ((iTemp8) ? 0.0 : fConst74 + fRec72[1]);
 		fRec72[0] = fTemp173 - std::floor(fTemp173);
-		double fTemp174 = std::max<double>(1.0, fConst0 * fSlow90 * ((iSlow51) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec72[0]), 65535))] + 1.0 : 1.0));
+		double fTemp174 = std::max<double>(1.0, fConst0 * fSlow92 * ((iSlow53) ? 0.0022 * ftbl0mydspSIG0[std::max<int>(0, std::min<int>(static_cast<int>(65536.0 * fRec72[0]), 65535))] + 1.0 : 1.0));
 		int iTemp175 = static_cast<int>(fTemp174);
 		double fTemp176 = std::floor(fTemp174);
 		double fTemp177 = fVec58[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp175))) & 16383] * (fTemp176 + (1.0 - fTemp174)) + (fTemp174 - fTemp176) * fVec58[(IOTA0 - std::min<int>(16385, std::max<int>(0, iTemp175 + 1))) & 16383];
@@ -1098,14 +1103,15 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 #undef fEntry2
 #undef fEntry3
 #undef fHslider2
+#undef fEntry4
 #undef fHslider3
 #undef fHslider4
 #undef fHslider5
-#undef fEntry4
 #undef fEntry5
+#undef fEntry6
 #undef fHslider6
 #undef fHslider7
-#undef fEntry6
+#undef fEntry7
 #undef fHslider8
 }
 
@@ -1146,6 +1152,9 @@ void Dsp::connect(uint32_t port,void* data)
 	case TREM_BOOST: 
 		fHslider5_ = (float*)data; // , 5.0, 0.0, 1e+01, 0.001 
 		break;
+	case CLOCK_DIV: 
+		fEntry4_ = (float*)data; // , 3.0, 0.0, 6.0, 1.0 
+		break;
 	case CLOCK_SYNC: 
 		fEntry3_ = (float*)data; // , 0.0, 0.0, 1.0, 1.0 
 		break;
@@ -1153,16 +1162,16 @@ void Dsp::connect(uint32_t port,void* data)
 		fEntry0_ = (float*)data; // , 0.0, 0.0, 1.0, 1.0 
 		break;
 	case REV_ON: 
-		fEntry5_ = (float*)data; // , 1.0, 0.0, 1.0, 1.0 
+		fEntry6_ = (float*)data; // , 1.0, 0.0, 1.0, 1.0 
 		break;
 	case REV_TYPE: 
 		fEntry1_ = (float*)data; // , 0.0, 0.0, 2.0, 1.0 
 		break;
 	case TRAILS: 
-		fEntry6_ = (float*)data; // , 0.0, 0.0, 1.0, 1.0 
+		fEntry7_ = (float*)data; // , 0.0, 0.0, 1.0, 1.0 
 		break;
 	case TREM_ON: 
-		fEntry4_ = (float*)data; // , 1.0, 0.0, 1.0, 1.0 
+		fEntry5_ = (float*)data; // , 1.0, 0.0, 1.0, 1.0 
 		break;
 	case TREM_TYPE: 
 		fEntry2_ = (float*)data; // , 0.0, 0.0, 2.0, 1.0 
@@ -1190,6 +1199,7 @@ void Dsp::del_instance(PluginLV2 *p)
 /*
 typedef enum
 {
+   CLOCK_DIV, 
    CLOCK_SYNC, 
    COLOR, 
    DECAY, 

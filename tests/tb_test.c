@@ -744,6 +744,14 @@ test_clock_sync(void)
   snprintf(msg, sizeof msg, "MIDI clock 120 BPM at x1 -> %.2f Hz (expected 2.0)", rate);
   check(fabs(rate - 2.0) < 0.25, msg);
   free(b);
+
+  /* CLOCK DIVISION scales the synced rate; 1/4 at the default x1 -> 0.5 Hz */
+  setp(P_CLOCK_DIV, 0.0f);
+  b = render_sine(h, sr, 1000.0, 3.0, 0.3, 0.0, &n);
+  rate = envelope_rate(b, n, sr, 0.5, 2.9);
+  snprintf(msg, sizeof msg, "MIDI clock with CLOCK DIVISION 1/4 -> %.2f Hz (expected 0.5)", rate);
+  check(fabs(rate - 0.5) < 0.1, msg);
+  free(b);
   close_plugin(h);
 }
 

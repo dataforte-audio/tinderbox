@@ -63,7 +63,16 @@ mult = ba.if(step == 0, 0.25,
        ba.if(step == 3, 1.0,
        ba.if(step == 4, 2.0,
        ba.if(step == 5, 3.0, 4.0))))));
-f_sync = tempo/60.0*mult;
+// CLOCK DIVISION is an additional divider/multiplier on the synced
+// tempo (x1 at its default, position 3), so a host can scale the synced
+// rate without moving the SPEED knob's pedal-style multiplier.
+cdiv = ba.if(clock_div == 0, 0.25,
+       ba.if(clock_div == 1, 1.0/3.0,
+       ba.if(clock_div == 2, 0.5,
+       ba.if(clock_div == 3, 1.0,
+       ba.if(clock_div == 4, 2.0,
+       ba.if(clock_div == 5, 3.0, 4.0))))));
+f_sync = tempo/60.0*mult*cdiv;
 f_lfo  = ba.if(clock_sync > 0.5, f_sync, f_free);
 
 lfo = os.osc(f_lfo);

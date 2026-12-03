@@ -39,7 +39,8 @@ JACK standalone app.
   parameter list).
 - **Tap tempo** on the desktop UI and over MIDI (CC 93), with 1/16, triplet,
   1/8 and 1/4 divisions; **MIDI clock sync** with the pedal's seven
-  multiplier/divider positions (1/4 … x4, x1 at noon).
+  multiplier/divider positions (1/4 … x4, x1 at noon), plus a host-side
+  CLOCK DIVISION for scaling the synced rate.
 - **True stereo** processing; a mono input feeds both channels.
 - **CPU:** about 0.8 % of one x86-64 core at 48 kHz in 256-sample blocks
   (`make cpu`); a Pi 4 is roughly an order of magnitude slower, so plan on
@@ -65,7 +66,7 @@ clock-face settings map 1:1.
 | EFFECT ORDER | Reverb > Tremolo / Tremolo > Reverb | Live Edit: the signal order |
 | TAP DIVISION | 1/16 / triplet / 1/8 / 1/4 | Division used by tap tempo |
 | MIDI CLOCK | off/on | Follow incoming MIDI clock |
-| CLOCK DIVISION | 1/4 / 1/3 / 1/2 / x1 / x2 / x3 / x4 | Sync multiplier (the LED colours are not modelled) |
+| CLOCK DIVISION | 1/4 / 1/3 / 1/2 / x1 / x2 / x3 / x4 | Additional divider/multiplier on the synced tempo, x1 at default; SPEED selects the pedal's primary multiplier |
 | TEMPO | 20–300 BPM | Host-visible tap/clock tempo |
 | TREMOLO ON | off/on | The left footswitch |
 | REVERB ON | off/on | The right footswitch |
