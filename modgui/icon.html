@@ -1,0 +1,52 @@
+<div class="mod-pedal tb-pedal">
+    <div mod-role="drag-handle" class="mod-drag-handle"></div>
+    <div class="tb-knob tb-intensity" mod-role="input-control-port" mod-port-symbol="intensity" mod-widget="film"></div>
+    <div class="tb-knob tb-mix" mod-role="input-control-port" mod-port-symbol="mix" mod-widget="film"></div>
+    <div class="tb-sel3 tb-trem_type" mod-role="input-control-port" mod-port-symbol="trem_type" mod-widget="film"></div>
+    <div class="tb-sel3 tb-rev_type" mod-role="input-control-port" mod-port-symbol="rev_type" mod-widget="film"></div>
+    <div class="tb-knob tb-decay" mod-role="input-control-port" mod-port-symbol="decay" mod-widget="film"></div>
+    <div class="tb-knob tb-speed" mod-role="input-control-port" mod-port-symbol="speed" mod-widget="film"></div>
+    <div class="tb-knob tb-color" mod-role="input-control-port" mod-port-symbol="color" mod-widget="film"></div>
+    <div class="tb-small tb-trem_boost" mod-role="input-control-port" mod-port-symbol="trem_boost" mod-widget="film"></div>
+    <div class="tb-small tb-predelay" mod-role="input-control-port" mod-port-symbol="predelay" mod-widget="film"></div>
+    <div class="tb-small tb-rev_boost" mod-role="input-control-port" mod-port-symbol="rev_boost" mod-widget="film"></div>
+    <div class="tb-sel2 tb-order" mod-role="input-control-port" mod-port-symbol="order" mod-widget="film"></div>
+    <div class="tb-foot tb-trem_on" mod-role="input-control-port" mod-port-symbol="trem_on" mod-widget="film"></div>
+    <div class="tb-foot tb-rev_on" mod-role="input-control-port" mod-port-symbol="rev_on" mod-widget="film"></div>
+    <div class="tb-bypassled mod-light" mod-role="bypass-light"></div>
+    <div class="tb-bypass" mod-role="bypass"></div>
+    <div class="mod-pedal-input">
+        {{#effect.ports.audio.input}}
+        <div class="mod-input mod-input-disconnected" title="{{name}}" mod-role="input-audio-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-input-image"></div>
+        </div>
+        {{/effect.ports.audio.input}}
+        {{#effect.ports.midi.input}}
+        <div class="mod-input mod-input-disconnected" title="{{name}}" mod-role="input-midi-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-input-image"></div>
+        </div>
+        {{/effect.ports.midi.input}}
+        {{#effect.ports.cv.input}}
+        <div class="mod-input mod-input-disconnected" title="{{name}}" mod-role="input-cv-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-input-image"></div>
+        </div>
+        {{/effect.ports.cv.input}}
+    </div>
+    <div class="mod-pedal-output">
+        {{#effect.ports.audio.output}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-audio-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.audio.output}}
+        {{#effect.ports.midi.output}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-midi-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.midi.output}}
+        {{#effect.ports.cv.output}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-cv-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.cv.output}}
+    </div>
+</div>

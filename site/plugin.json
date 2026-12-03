@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dataforte-audio/site-spec/v1/plugin.schema.json",
+  "schema_version": 1,
+  "id": "tinderbox",
+  "name": "Tinderbox",
+  "tagline": "Three tremolos, three reverbs, one spark",
+  "categories": [
+    "modulation",
+    "reverb"
+  ],
+  "tags": [
+    "tremolo",
+    "harmonic-tremolo",
+    "spring-reverb",
+    "plate-reverb",
+    "hall-reverb",
+    "tap-tempo",
+    "midi",
+    "stereo"
+  ],
+  "features": [
+    "Three tremolos: '61 harmonic, '63 tube bias and '65 photocell",
+    "Three reverbs: '60s spring, '70s plate and '80s modulated hall",
+    "Independent tremolo and reverb footswitches and an effect-order switch",
+    "Live Edit controls on the face: pre-delay, per-side boost/cut and order",
+    "Tap tempo with 1/16, triplet, 1/8 and 1/4 divisions, and MIDI clock sync",
+    "True stereo processing, ±3 dB per-side boost/cut and reverb trails"
+  ],
+  "based_on": {
+    "circuit": "Flint v2 (control set and ranges)",
+    "maker": "Strymon",
+    "note": "An original model: no firmware, code or preset data from the original is used."
+  },
+  "status": "stable",
+  "hero": "images/hero.png",
+  "hero_alt": "Tinderbox at its default settings",
+  "gallery": [],
+  "demos": [],
+  "presets_file": "presets.json",
+  "attribution": [
+    {
+      "name": "DPF",
+      "license": "GPL-2.0-or-later",
+      "url": "https://github.com/DISTRHO/DPF"
+    },
+    {
+      "name": "Faust",
+      "license": "GPL-2.0-or-later",
+      "url": "https://faust.grame.fr"
+    },
+    {
+      "name": "Bitcount Grid Double",
+      "license": "SIL Open Font License 1.1",
+      "url": "https://github.com/benjitaylor/bitcount"
+    }
+  ],
+  "links": {}
+}

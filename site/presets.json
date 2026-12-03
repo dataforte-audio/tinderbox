@@ -1,0 +1,187 @@
+[
+  {
+    "name": "Init - '61 harmonic into '60s spring",
+    "values": {},
+    "source": "The pedal's factory default knob positions (manual p.34)."
+  },
+  {
+    "name": "Dreamy Warm Trem",
+    "values": {
+      "intensity": 5.5,
+      "speed": 3,
+      "mix": 7,
+      "color": 7,
+      "decay": 7
+    },
+    "source": "Manual, Appendix 1 sample settings: '61 harmonic + '60s spring."
+  },
+  {
+    "name": "Short Poppy Trem",
+    "values": {
+      "trem_type": 2,
+      "rev_type": 2,
+      "intensity": 9.5,
+      "speed": 7,
+      "color": 7,
+      "decay": 7.5
+    },
+    "source": "Manual, Appendix 1 sample settings: '65 photocell + '80s hall."
+  },
+  {
+    "name": "Ocean Waves",
+    "values": {
+      "intensity": 3.5,
+      "speed": 3,
+      "mix": 7,
+      "color": 7,
+      "decay": 8
+    },
+    "source": "Manual, Appendix 1 sample settings: '61 harmonic + '60s spring."
+  },
+  {
+    "name": "Vaporize",
+    "values": {
+      "trem_type": 2,
+      "rev_type": 2,
+      "intensity": 8,
+      "speed": 4,
+      "mix": 7.5,
+      "color": 8.5,
+      "decay": 8
+    },
+    "source": "Manual, Appendix 1 sample settings: '65 photocell + '80s hall."
+  },
+  {
+    "name": "Slide On Out",
+    "values": {
+      "intensity": 3,
+      "speed": 3.5,
+      "mix": 7,
+      "color": 7.5,
+      "decay": 7.5
+    },
+    "source": "Manual, Appendix 1 sample settings: '61 harmonic + '60s spring."
+  },
+  {
+    "name": "Brownface Breathe",
+    "values": {
+      "rev_type": 1,
+      "intensity": 6,
+      "speed": 2.5,
+      "color": 6,
+      "decay": 5.5,
+      "predelay": 1.5,
+      "trails": 1
+    },
+    "source": "House setting: the brown-panel band sweep with a short plate behind it."
+  },
+  {
+    "name": "Swamp Bias",
+    "values": {
+      "trem_type": 1,
+      "intensity": 7,
+      "speed": 3,
+      "mix": 4,
+      "color": 4,
+      "trem_boost": 6,
+      "order": 1,
+      "trails": 1
+    },
+    "source": "House setting: tube-bias lope into a dark spring tank, tremolo first."
+  },
+  {
+    "name": "Surf Chop",
+    "values": {
+      "trem_type": 2,
+      "intensity": 9,
+      "speed": 6,
+      "color": 7,
+      "decay": 6,
+      "trem_boost": 6.5,
+      "trails": 1
+    },
+    "source": "House setting: the photocell's hard edge with a splashy spring."
+  },
+  {
+    "name": "Plate & Bias",
+    "values": {
+      "trem_type": 1,
+      "rev_type": 1,
+      "intensity": 6,
+      "speed": 4,
+      "mix": 6,
+      "color": 6,
+      "decay": 7,
+      "predelay": 1,
+      "trails": 1
+    },
+    "source": "House setting: the thick plate under a medium tube tremolo."
+  },
+  {
+    "name": "Hall Cathedral",
+    "values": {
+      "rev_type": 2,
+      "intensity": 3,
+      "speed": 2,
+      "mix": 8,
+      "decay": 9,
+      "predelay": 4,
+      "trails": 1
+    },
+    "source": "House setting: long modulated hall with pre-delay and a slow harmonic sweep."
+  },
+  {
+    "name": "Reverb Only",
+    "values": {
+      "rev_type": 2,
+      "mix": 8,
+      "color": 6,
+      "decay": 8,
+      "predelay": 2,
+      "trem_on": 0,
+      "trails": 1
+    },
+    "source": "House setting: the '80s hall alone."
+  },
+  {
+    "name": "Tremolo Only",
+    "values": {
+      "trem_type": 2,
+      "intensity": 8,
+      "speed": 6,
+      "trem_boost": 6,
+      "rev_on": 0
+    },
+    "source": "House setting: the photocell chop with no reverb."
+  },
+  {
+    "name": "Trem into Hall",
+    "values": {
+      "trem_type": 1,
+      "rev_type": 2,
+      "speed": 3,
+      "mix": 7,
+      "color": 5.5,
+      "decay": 8,
+      "predelay": 2.5,
+      "order": 1,
+      "trails": 1
+    },
+    "source": "House setting: tremolo before the hall, so the tail is smooth rather than chopped."
+  },
+  {
+    "name": "Boosted Solo",
+    "values": {
+      "rev_type": 1,
+      "intensity": 4,
+      "speed": 3.5,
+      "mix": 6,
+      "color": 6.5,
+      "decay": 6,
+      "trem_boost": 7,
+      "rev_boost": 7,
+      "trails": 1
+    },
+    "source": "House setting: both sides at +1.2 dB to lift a solo."
+  }
+]

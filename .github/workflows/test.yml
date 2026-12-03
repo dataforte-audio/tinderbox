@@ -1,0 +1,51 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# Builds the plugin on Linux and runs the whole local suite: DSP behaviour,
+# the CLAP smoke test, the real UI under Xvfb and the modgui against the
+# cairo artwork. The release workflow only builds and validates, so this is
+# the only place the tests run unattended.
+jobs:
+  test:
+    name: Build and test (Linux x86_64)
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential pkg-config \
+            libcairo2-dev libx11-dev libxext-dev libxrandr-dev \
+            libxrender-dev libxtst-dev libgl1-mesa-dev \
+            xvfb python3-pil
+
+      - name: Build
+        run: make HAVE_CAIRO=true
+
+      - name: Generated preset table is current
+        run: |
+          make presets
+          git diff --exit-code -- plugins/Tinderbox/Presets.hpp
+
+      - name: Test
+        run: make test-all
+
+      - name: Website fragment is current
+        run: make site-check
+
+      - name: Upload UI screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-shots
+          path: build/ui-shots/
+          if-no-files-found: ignore
