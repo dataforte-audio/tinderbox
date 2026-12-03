@@ -214,7 +214,7 @@ published Flint v2 manual. The following are estimates or original choices:
 - **DECAY ranges** are our own: spring 1–5 s (the measured broadband RT60 at maximum is about 3.5 s), plate 0.8 s–near infinite,
   hall 1.2 s–near infinite. The manual only says short to long and that the
   '70s/'80s verbs approach infinite at maximum. At DECAY 10 the measured
-  broadband RT60 is about 18 s, not literally infinite.
+  broadband RT60 is about 15–16 s, not literally infinite.
 - **COLOR** is a 700 Hz–14 kHz damping law (estimated); the manual describes
   only darker to brighter.
 - **PRE-DELAY** goes to 200 ms (estimated). The manual does not publish a

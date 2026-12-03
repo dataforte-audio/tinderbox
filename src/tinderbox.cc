@@ -666,7 +666,7 @@ void always_inline Dsp::compute(int count, FAUSTFLOAT *input0, FAUSTFLOAT *input
 		double fTemp14 = ((fTemp13 > fRec6[1]) ? fConst7 : fConst6);
 		fRec6[0] = fTemp13 * fTemp14 + fRec6[1] * (1.0 - fTemp14);
 		fRec11[0] = fSlow11 + 0.999 * fRec11[1];
-		double fTemp15 = 1.0 - 0.1 * fRec11[0] * std::pow(1.0 - fRec6[0], 0.45);
+		double fTemp15 = 1.0 - 0.1 * fRec11[0] * (1.0 - std::pow(fRec6[0], 0.55));
 		double fTemp16 = 0.010000000000000002 * fRec11[0];
 		double fTemp17 = tanh(fTemp16);
 		double fTemp18 = 1.0 - 0.1 * fRec11[0] * (1.0 - std::pow(fTemp12, 1.35));

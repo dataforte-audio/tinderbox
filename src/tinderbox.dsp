@@ -125,7 +125,7 @@ with {
   lit0 = max(0.0, (b - 0.10)/0.90);
   lit  = pow(lit0, 1.5);
   env = lit : photo_env;
-  g   = 1.0 - d*pow(1.0 - env, 0.45);
+  g   = (1.0 - d) + d*pow(env, 0.55);
 };
 
 trem(x) = ba.if(ty == 0, harm(x), ba.if(ty == 1, tube_gain(x), photo(x)));
