@@ -219,17 +219,20 @@ with {
   m6 = ba.if(ry == 2, 1.0 + 0.0022*os.osc(0.14 + ph*0.023), 1.0);
   m7 = ba.if(ry == 2, 1.0 + 0.0022*os.osc(0.08 + ph*0.005), 1.0);
 
-  fb(i) = min(0.9995, pow(10.0, 0.0 - 3.0*cd(i, 0.0)/t60));
+  // The right channel runs 0.7 ms longer combs, so a mono input still
+  // produces a stereo tail (the two springs / two sides of the plate).
+  coff = 0.0007*hf;
+  fb(i) = min(0.9995, pow(10.0, 0.0 - 3.0*cd(i, coff)/t60));
 
   combs(xx) = (0.125)*(
-      comb(cd(0, 0.0), fb(0), fc, m0, xx) +
-      comb(cd(1, 0.0), fb(1), fc, m1, xx) +
-      comb(cd(2, 0.0), fb(2), fc, m2, xx) +
-      comb(cd(3, 0.0), fb(3), fc, m3, xx) +
-      comb(cd(4, 0.0), fb(4), fc, m4, xx) +
-      comb(cd(5, 0.0), fb(5), fc, m5, xx) +
-      comb(cd(6, 0.0), fb(6), fc, m6, xx) +
-      comb(cd(7, 0.0), fb(7), fc, m7, xx));
+      comb(cd(0, coff), fb(0), fc, m0, xx) +
+      comb(cd(1, coff), fb(1), fc, m1, xx) +
+      comb(cd(2, coff), fb(2), fc, m2, xx) +
+      comb(cd(3, coff), fb(3), fc, m3, xx) +
+      comb(cd(4, coff), fb(4), fc, m4, xx) +
+      comb(cd(5, coff), fb(5), fc, m5, xx) +
+      comb(cd(6, coff), fb(6), fc, m6, xx) +
+      comb(cd(7, coff), fb(7), fc, m7, xx));
 };
 
 // ====================================================================
@@ -263,7 +266,7 @@ with {
   rr = ba.if(order > 0.5, tr, xr);
 
   // one reverb instance
-  wl = rev_channel(rgi*rl, 1.0, 0.0);
+  wl = rev_channel(rgi*rl, 0.0, 0.0);
   wr = rev_channel(rgi*rr, 1.0, 1.0);
 
   // Reverb mix on its input.  When the reverb is off the dry path must

@@ -40,9 +40,9 @@ JACK standalone app.
   1/8 and 1/4 divisions; **MIDI clock sync** with the pedal's seven
   multiplier/divider positions (1/4 … x4, x1 at noon).
 - **True stereo** processing; a mono input feeds both channels.
-- **CPU:** about 0.6 % of one x86-64 core at 48 kHz in 256-sample blocks
+- **CPU:** about 0.8 % of one x86-64 core at 48 kHz in 256-sample blocks
   (`make cpu`); a Pi 4 is roughly an order of magnitude slower, so plan on
-  around 6 %.
+  around 8 %.
 
 ## Controls
 
